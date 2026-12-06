@@ -1,0 +1,9 @@
+out/
+toolchain/
+local.properties
+.env
+.env.*
+*.jks
+*.keystore
+*.p12
+*.apk
